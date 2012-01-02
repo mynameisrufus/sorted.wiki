@@ -4,7 +4,7 @@ Here is the named scope for your model(s):
 
 ```ruby
 class MyModel < ActiveRecord::Base
-  named_scope :sort, lambda { |sort, order|
+  named_scope :sorted, lambda { |sort, order|
     { :order =>  Sorted::Parser.new(sort, order).to_sql }
   } 
 end
